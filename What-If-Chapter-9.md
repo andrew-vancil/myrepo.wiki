@@ -11,7 +11,7 @@
 ### 9.2 - The Structure of Measurement Error
 - Measurement bias arises in the presence of measurement error, but there is no single structure to summarize measurement error\
 - If $U_A$ and $U_Y$ are independent of Y and A, then the measurement error is nondifferential
-- Independent, differential measurement error involves either the true outcome affecting the measurement of the treatment, $U_A -> Y$, or the true value of the treatment affects the measurement of the outcome, $A -> U_Y$
+- Independent, differential measurement error involves either the true outcome affecting the measurement of the treatment, $U_A \to Y$, or the true value of the treatment affects the measurement of the outcome, $A \to U_Y$
     - Ex1: study of drug use in dementia patients where the drug use data was gathered from interviews
     - Ex2: Closer monitoring of patients taking drug A when there's a suspicion that A causes liver toxicity
 - Also scenarios of dependent, differential measurement error
