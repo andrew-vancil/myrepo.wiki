@@ -24,7 +24,7 @@
 ### 9.4 - Intention-to-Treat Effect: The effect of a misclassified treatment
 - Introduction of $Z$, the assigned treatment, and $A$ becomes the received treatment
 - $Z$ measures "the effect of assigning participants to being treated with $A$"
-- $Z$ can have a direct causal effect on the outcome
+- $Z$ can have a direct causal effect on the outcome, such as voluntary diet change when assigned a treatment
 
 <img width="263" alt="Screen Shot 2022-12-06 at 2 38 16 PM" src="https://user-images.githubusercontent.com/72818699/206006340-75f45ac8-9d47-4718-bf2f-7b2b8e52c55b.png">
 
